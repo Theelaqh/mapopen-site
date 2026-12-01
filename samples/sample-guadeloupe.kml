@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Test MapOpen - Guadeloupe</name>
+  <Style id="parcelle"><LineStyle><color>ff00ffff</color><width>3</width></LineStyle>
+    <PolyStyle><color>5500ffff</color></PolyStyle></Style>
+  <Style id="route"><LineStyle><color>ff0000ff</color><width>4</width></LineStyle></Style>
+  <Folder><name>Parcelles</name>
+    <Placemark><name>Parcelle A (Baie-Mahault)</name><styleUrl>#parcelle</styleUrl>
+      <ExtendedData><Data name="Culture"><value>Canne à sucre</value></Data>
+        <Data name="Propriétaire"><value>Exemple</value></Data></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>
+        -61.5950,16.2650,0 -61.5900,16.2650,0 -61.5900,16.2690,0 -61.5950,16.2690,0 -61.5950,16.2650,0
+      </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+    <Placemark><name>Parcelle B (Petit-Bourg)</name><styleUrl>#parcelle</styleUrl>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>
+        -61.5920,16.1950,0 -61.5860,16.1950,0 -61.5850,16.2000,0 -61.5925,16.2005,0 -61.5920,16.1950,0
+      </coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+  </Folder>
+  <Folder><name>Points</name>
+    <Placemark><name>Pointe-à-Pitre</name><description><![CDATA[<b>Point de départ</b> du test]]></description>
+      <Point><coordinates>-61.5331,16.2411,0</coordinates></Point></Placemark>
+    <Placemark><name>Basse-Terre</name><Point><coordinates>-61.7261,15.9985,0</coordinates></Point></Placemark>
+  </Folder>
+  <Folder><name>Itinéraires</name>
+    <Placemark><name>Pointe-à-Pitre → Basse-Terre (approximatif)</name><styleUrl>#route</styleUrl>
+      <LineString><coordinates>
+        -61.5331,16.2411 -61.5900,16.2300 -61.5950,16.1900 -61.6100,16.1200 -61.6400,16.0500 -61.6900,16.0100 -61.7261,15.9985
+      </coordinates></LineString></Placemark>
+  </Folder>
+</Document>
+</kml>
